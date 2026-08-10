@@ -1,4 +1,4 @@
-# This program checks if I have enough time to study.
+# This program checks if the user has enough time to study.
 
 name = input("What is your name? ")
 free_hours = float(input("How many free hours do you have today? "))
